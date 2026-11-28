@@ -15,7 +15,7 @@ coverAlt: "Titelbild: Claude kann nicht zeichnen. Also habe ich ihm Werkzeuge ge
 
 Die [erste Version von Morserunner](https://morserunner.wust.io/) habe ich vor über zehn Jahren noch selbst gemalt und programmiert. Für den Nachfolger sollte das die KI übernehmen.
 
-In [Karakuri](https://blog.tobiaswust.de/mein-eigener-app-store/), meiner Fabrik für Browser-Spiele, baut Claude jedes Spiel selbst. Code, Logik, Texte, Tests: Das kann es richtig gut. Grafik kann es nicht. Es kann ein Bild nur aus Code zusammensetzen. Das ergibt saubere Formen, aber keine Figur, die man sich merkt.
+In [Karakuri](https://blog.tobiaswust.de/little-lift-games/), meiner Fabrik für Browser-Spiele, baut Claude jedes Spiel selbst. Code, Logik, Texte, Tests: Das kann es richtig gut. Grafik kann es nicht. Es kann ein Bild nur aus Code zusammensetzen. Das ergibt saubere Formen, aber keine Figur, die man sich merkt.
 
 Also habe ich Claude ein eigenes Werkzeug gegeben: **imagegen**, ein Plugin für Claude Code, das echte Bildmodelle anspricht. Claude zeichnet nicht mehr selbst, es beauftragt.
 

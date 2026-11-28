@@ -13,7 +13,7 @@ coverAlt: "Cover image: A budget, not a ban: how much should an AI agent be allo
 
 ---
 
-In my [last article](https://blog.wust.dev/claude-cant-draw/) I showed how Claude, inside [Karakuri](https://blog.wust.dev/my-own-app-store/), my factory for browser games, uses my imagegen plugin to create real game art. The image and video models behind it charge per call. So an agent that works on its own can also spend money on its own.
+In my [last article](https://blog.wust.dev/claude-cant-draw/) I showed how Claude, inside [Karakuri](https://blog.wust.dev/little-lift-games/), my factory for browser games, uses my imagegen plugin to create real game art. The image and video models behind it charge per call. So an agent that works on its own can also spend money on its own.
 
 The simplest fix would have been a ban: images only at the push of a button, every call confirmed first. Then the agent would be back to being a tool I operate. Instead I went with what you'd give a new employee: a budget.
 

@@ -1,6 +1,12 @@
 # One build, two domains. Each domain serves its language folder at the root.
 # Files that exist at the root (/_astro, /pagefind, /media, /tw.svg …) are served as they are,
 # because these rules are not forced.
+# Renamed posts (must come before the domain rewrites)
+https://blog.tobiaswust.de/mein-eigener-app-store/*  https://blog.tobiaswust.de/little-lift-games/  301!
+https://blog.wust.dev/my-own-app-store/*             https://blog.wust.dev/little-lift-games/  301!
+https://blog.tobiaswust.de/mein-eigener-app-store    https://blog.tobiaswust.de/little-lift-games/  301!
+https://blog.wust.dev/my-own-app-store               https://blog.wust.dev/little-lift-games/  301!
+
 https://blog.wust.dev/*        /en/:splat  200
 https://blog.tobiaswust.de/*   /de/:splat  200
 

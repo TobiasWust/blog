@@ -15,7 +15,7 @@ coverAlt: "Cover image: Claude can't draw. So I built it some tools"
 
 I drew and programmed the [first version of Morserunner](https://morserunner.wust.io/) myself, more than ten years ago. For the sequel, I wanted the AI to take over.
 
-In [Karakuri](https://blog.wust.dev/my-own-app-store/), my factory for browser games, Claude builds every game on its own. Code, logic, copy, tests: it's genuinely good at all of that. Graphics, not so much. It can only put an image together out of code. That gives you clean shapes, but not a character anyone remembers.
+In [Karakuri](https://blog.wust.dev/little-lift-games/), my factory for browser games, Claude builds every game on its own. Code, logic, copy, tests: it's genuinely good at all of that. Graphics, not so much. It can only put an image together out of code. That gives you clean shapes, but not a character anyone remembers.
 
 So I gave Claude a tool of its own: **imagegen**, a Claude Code plugin that talks to real image models. Claude no longer draws. It commissions.
 

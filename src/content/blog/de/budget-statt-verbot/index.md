@@ -13,7 +13,7 @@ coverAlt: "Titelbild: Budget statt Verbot: Wie viel darf ein KI-Agent ausgeben?"
 
 ---
 
-Im [letzten Artikel](https://blog.tobiaswust.de/claude-kann-nicht-zeichnen/) habe ich gezeigt, wie Claude in [Karakuri](https://blog.tobiaswust.de/mein-eigener-app-store/), meiner Fabrik für Browser-Spiele, mit meinem Plugin imagegen echte Spielgrafik erzeugt. Die Bild- und Videomodelle dahinter rechnen pro Aufruf ab. Ein Agent, der selbstständig arbeitet, kann also auch selbstständig Geld ausgeben.
+Im [letzten Artikel](https://blog.tobiaswust.de/claude-kann-nicht-zeichnen/) habe ich gezeigt, wie Claude in [Karakuri](https://blog.tobiaswust.de/little-lift-games/), meiner Fabrik für Browser-Spiele, mit meinem Plugin imagegen echte Spielgrafik erzeugt. Die Bild- und Videomodelle dahinter rechnen pro Aufruf ab. Ein Agent, der selbstständig arbeitet, kann also auch selbstständig Geld ausgeben.
 
 Die einfachste Lösung wäre ein Verbot gewesen: Bilder nur auf Knopfdruck, jeder Aufruf mit Rückfrage. Dann wäre der Agent wieder ein Werkzeug, das ich bediene. Ich habe mich für das entschieden, was man auch einem neuen Mitarbeiter gibt: ein Budget.
 
