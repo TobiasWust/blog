@@ -13,7 +13,7 @@ coverAlt: "Titelbild: Ein Spielestudio aus einer Person und einem Fließband"
 
 ---
 
-Vor einer Woche hatte ich mir meinen eigenen App Store gebaut: Karakuri, eine Fabrik, die Browser-Spiele nach festen Regeln baut und prüft, und einen Launcher, in dem sie landen. Daraus ist in sieben Tagen mehr geworden. **[Little Lift Games](https://littlelift.games/de/)** ist ein kleines Studio für Casual Games: kurze, freundliche Spiele für die Bahn oder die Kaffeepause. Acht stehen im [Spieleladen auf littlelift.games](https://littlelift.games/de/games/), vier davon gibt es auch im [Google Play Store](https://play.google.com/store/apps/developer?id=Little+Lift+Games).
+Ende November hatte ich mir meinen eigenen App Store gebaut: Karakuri, eine Fabrik, die Browser-Spiele nach festen Regeln baut und prüft, und einen Launcher, in dem sie landen. Daraus ist innerhalb einer Woche mehr geworden. **[Little Lift Games](https://littlelift.games/de/)** ist ein kleines Studio für Casual Games: kurze, freundliche Spiele für die Bahn oder die Kaffeepause. Zehn stehen im [Spieleladen auf littlelift.games](https://littlelift.games/de/games/), acht davon gibt es inzwischen auch im [Google Play Store](https://play.google.com/store/apps/developer?id=Little+Lift+Games). Am Apple App Store arbeite ich gerade.
 
 Das Studio bin ich allein. Den Rest erledigt ein Fließband aus KI-Agenten.
 
@@ -21,7 +21,7 @@ Das Studio bin ich allein. Den Rest erledigt ein Fließband aus KI-Agenten.
 
 ## Das Spiel ist der kleinste Teil
 
-Ein fertiges Spiel ist noch kein veröffentlichtes. Dazwischen liegt eine lange Liste: Android-App bauen, Store-Eintrag schreiben, Bilder in jedem Format, Übersetzungen, Datenschutzerklärung, Werbung einbinden, hochladen, auf Googles Prüfung warten, die Website nachziehen. Für ein Spiel ist das ein Nachmittag. Für zehn ist es ein Job.
+Ein fertiges Spiel ist noch kein veröffentlichtes. Dazwischen liegt eine lange Liste: Android-App bauen, Store-Eintrag schreiben, Bilder in jedem Format, Übersetzungen, Datenschutzerklärung, Werbung einbinden, hochladen, auf Googles Prüfung warten, die Website nachziehen. Für ein Spiel ist das ein Nachmittag. Für zehn ist es ein Job, und mit dem App Store kommt alles noch einmal dazu.
 
 Genau das ist ein Studio: nicht das Spiel, sondern alles drumherum. Und fast alles davon folgt Regeln.
 
@@ -33,13 +33,13 @@ Genau das ist ein Studio: nicht das Spiel, sondern alles drumherum. Und fast all
 
 ![Links Karakuri mit grünem Check und Status, rechts die Flotte in der Werft mit dem Google-Play-Stand jedes Spiels](./2-fliessband.png)
 
-## Werbung, aber nur im Store
+## Kostenlos im Browser, Werbung nur im Store
 
-Vor einer Woche habe ich geschrieben: „Ohne Werbung, versprochen.“ Das gilt weiter, im Browser. Auf littlelift.games und als installierte Web-App sind alle Spiele kostenlos und werbefrei. Die Android-Apps zeigen dagegen ab und zu eine Werbepause. Wer will, schaltet sie für 1,99 € ab.
+Im Browser und als installierte Web-App (PWA) sind alle Spiele kostenlos und ohne Werbung. Das bleibt so, auch für jedes neue Spiel. Viele davon gibt es inzwischen aber auch im Google Play Store. Dort läuft ab und zu eine Werbepause, und wer sie nicht will, kauft sie einmalig für 1,99 € weg. Am Apple App Store arbeite ich gerade, dort soll es genauso laufen.
 
-Warum? Weil ich wissen will, wie weit ein Ein-Personen-Studio kommt. Dazu gehört der Store mit allem, was er verlangt. Wo die Werbung hindarf, steht als Regel, die der Agent selbst umsetzt: nie beim Start, nie mitten im Spiel.
+Warum? Weil ich wissen will, wie weit ein Ein-Personen-Studio kommt. Dazu gehören die Stores mit allem, was sie verlangen. Wo die Werbung hindarf, steht als Regel, die der Agent selbst umsetzt: nie beim Start, nie mitten im Spiel.
 
-![Dasselbe Spiel zweimal: im Browser kostenlos und ohne Werbung, im Play Store mit „Enthält Werbung“](./3-zwei-wege.png)
+![Dasselbe Spiel zweimal: im Browser kostenlos und ohne Werbung, im Play Store mit Werbung, die man für 1,99 € wegkauft](./3-zwei-wege.png)
 
 ## Was ich daraus mitnehme
 
@@ -47,7 +47,7 @@ Früher brauchte ein Studio Leute für Store, Übersetzung, Grafik und Release. 
 
 ---
 
-Spielen könnt ihr unter **[littlelift.games](https://littlelift.games/)**. Im Browser ohne Werbung, das Versprechen gilt.
+Spielen könnt ihr unter **[littlelift.games](https://littlelift.games/)**. Im Browser kostenlos und ohne Werbung, und das bleibt so.
 
 **Welchen Teil eurer Arbeit würdet ihr als Erstes ans Fließband geben und welchen nie?**
 

@@ -13,7 +13,7 @@ coverAlt: "Cover image: A game studio made of one person and an assembly line"
 
 ---
 
-A week ago I had built my own app store: Karakuri, a factory that builds and checks browser games against fixed rules, plus a launcher where they end up. In seven days that turned into something bigger. **[Little Lift Games](https://littlelift.games/en/)** is a small studio for casual games: short, friendly games for the train or your coffee break. Eight are on the [game shelf at littlelift.games](https://littlelift.games/en/games/), and four of them are also on [Google Play](https://play.google.com/store/apps/developer?id=Little+Lift+Games).
+In late November I had built my own app store: Karakuri, a factory that builds and checks browser games against fixed rules, plus a launcher where they end up. Within a week that turned into something bigger. **[Little Lift Games](https://littlelift.games/en/)** is a small studio for casual games: short, friendly games for the train or your coffee break. Ten are on the [game shelf at littlelift.games](https://littlelift.games/en/games/), and eight of them are already on [Google Play](https://play.google.com/store/apps/developer?id=Little+Lift+Games). I'm working on Apple's App Store right now.
 
 The studio is just me. An assembly line of AI agents does the rest.
 
@@ -21,7 +21,7 @@ The studio is just me. An assembly line of AI agents does the rest.
 
 ## The game is the smallest part
 
-A finished game isn't a published one. In between sits a long list: build the Android app, write the store listing, images in every format, translations, privacy policy, ads, upload, wait for Google's review, update the website. For one game that's an afternoon. For ten, it's a job.
+A finished game isn't a published one. In between sits a long list: build the Android app, write the store listing, images in every format, translations, privacy policy, ads, upload, wait for Google's review, update the website. For one game that's an afternoon. For ten, it's a job, and the App Store adds it all over again.
 
 That's what a studio really is: not the game, but everything around it. And almost all of it follows rules.
 
@@ -33,13 +33,13 @@ That's what a studio really is: not the game, but everything around it. And almo
 
 ![Left, Karakuri with green checks and status; right, the fleet in Werft with each game's Google Play status](./2-fliessband.png)
 
-## Ads, but only in the store
+## Free in the browser, ads only in the store
 
-A week ago I wrote: "No ads, I promise." That still holds, in the browser. On littlelift.games and as an installed web app, every game is free and ad-free. The Android apps, on the other hand, show an ad break now and then. If you want, you can turn them off for €1.99.
+In the browser and as an installed web app (PWA), every game is free and ad-free. That stays that way, for every new game too. Many of them are now also on Google Play, though. There you get an ad break now and then, and if you don't want it, a one-time €1.99 makes it go away. I'm working on Apple's App Store right now, and it will work the same way there.
 
-Why? Because I want to find out how far a one-person studio can get. And that includes the store, with everything it asks for. Where ads are allowed is a rule the agent applies on its own: never at launch, never mid-game.
+Why? Because I want to find out how far a one-person studio can get. And that includes the stores, with everything they ask for. Where ads are allowed is a rule the agent applies on its own: never at launch, never mid-game.
 
-![The same game twice: free and ad-free in the browser, "Contains ads" on Google Play](./3-zwei-wege.png)
+![The same game twice: free and ad-free in the browser, on Google Play with ads you can buy your way out of for €1.99](./3-zwei-wege.png)
 
 ## What I'm taking away
 
@@ -47,7 +47,7 @@ A studio used to need people for the store, translation, graphics and releases. 
 
 ---
 
-You can play at **[littlelift.games](https://littlelift.games/)**. No ads in the browser, the promise holds.
+You can play at **[littlelift.games](https://littlelift.games/)**. Free and ad-free in the browser, and it's staying that way.
 
 **Which part of your work would you put on the assembly line first, and which part never?**
 
